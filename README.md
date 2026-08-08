@@ -51,23 +51,6 @@ Play it by walking around an infinite, chunk-streamed world, breaking and placin
 ├── hud.js              # UI overlay: hotbar, menus, options panel
 ├── performance.js        # Device capability detection & quality presets
 └── settings.js          # Shared runtime settings (FOV, render distance, quality)
-```
-
-## 🚀 Setup
-
-```bash
-npm install
-npm run dev
-```
-
-Then open the local URL Vite prints (usually `http://localhost:5173`) in your browser.
-
-## 📦 Build
-
-```bash
-npm run build
-npm run preview   # preview the production build locally
-```
 
 ## 🗺️ Roadmap Ideas
 
@@ -76,4 +59,9 @@ npm run preview   # preview the production build locally
 - Mob spawning
 - Crafting
 
+🗺️ Roadmap Ideas
+Inventory system beyond the hotbar
+Save/load world state
+Mob spawning
+Crafting
 
